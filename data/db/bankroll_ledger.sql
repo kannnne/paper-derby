@@ -1985,3 +1985,13 @@ INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES 
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9858.6,'favourite',1985,'派彩 favourite:WIN #1',943,'2026-12-02T18:46:26');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9858.6,'favourite',1986,'派彩 favourite:PLA #1',944,'2026-12-02T18:46:26');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10157.1,'monkey',1987,'派彩 monkey:PLA #1',945,'2026-12-02T18:46:26');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-20,9767.6,'place_only',1988,'落注 place_only:PLA #2',946,'2026-12-02T18:59:27');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,10426.6,'adaptive',1989,'落注 adaptive:PLA #2',947,'2026-12-02T18:59:27');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-30,9272.5,'qpl_box',1990,'落注 qpl_box:QPL #2',948,'2026-12-02T18:59:27');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-40,9360,'tri_banker',1991,'落注 tri_banker:TRI #2',949,'2026-12-02T18:59:27');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,9848.6,'favourite',1992,'落注 favourite:WIN #2',950,'2026-12-02T18:59:27');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,9838.6,'favourite',1993,'落注 favourite:PLA #2',951,'2026-12-02T18:59:27');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,10147.1,'monkey',1994,'落注 monkey:PLA #2',952,'2026-12-02T18:59:27');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,-1439.33,'daily_picks',1995,'落注 daily_picks:WIN #6',953,'2026-12-02T18:59:27');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-150,-1589.33,'daily_picks',1996,'落注 daily_picks:FF #14',954,'2026-12-02T18:59:27');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-240,-1829.33,'daily_picks',1997,'落注 daily_picks:QTT #15',955,'2026-12-02T18:59:27');
