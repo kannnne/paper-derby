@@ -44844,6 +44844,11 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8,9,6,3',1120
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8,9,6',878,'TCE','20261202-HV-02');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6,8,9',105,'TRI','20261202-HV-02');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8',73,'WIN','20261202-HV-02');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8/11',270,'DBL','20261202-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8/2',2914,'DBL','20261202-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6,8,9/2,4,11',146664,'DT','20261202-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,11',2418,'FCT','20261202-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,4,10,11',6920,'FF','20261202-HV-03');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('11',24,'PLA','20261202-HV-03');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2',69,'PLA','20261202-HV-03');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('4',19.5,'PLA','20261202-HV-03');
@@ -44851,4 +44856,7 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,11',1483,'Q
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,11',413,'QPL','20261202-HV-03');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,4',237.5,'QPL','20261202-HV-03');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('4,11',81.5,'QPL','20261202-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,11,4,10',184272,'QTT','20261202-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,11,4',17609,'TCE','20261202-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,4,11',2172,'TRI','20261202-HV-03');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2',333.5,'WIN','20261202-HV-03');
