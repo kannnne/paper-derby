@@ -2022,3 +2022,13 @@ INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES 
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10159.1,'monkey',2022,'派彩 monkey:PLA #3',961,'2026-12-02T19:48:07');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-1146.33,'daily_picks',2023,'派彩 daily_picks:PLA #7',962,'2026-12-02T19:48:07');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9425,'tri_banker',2024,'派彩 tri_banker:TRI #3',958,'2026-12-02T19:50:23');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-20,9783.6,'place_only',2025,'落注 place_only:PLA #4',963,'2026-12-02T19:59:02');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,9929.5,'win_value',2026,'落注 win_value:WIN #4',964,'2026-12-02T19:59:02');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-30,9317.5,'qpl_box',2027,'落注 qpl_box:QPL #4',965,'2026-12-02T19:59:02');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,9823.1,'favourite',2028,'落注 favourite:WIN #4',966,'2026-12-02T19:59:02');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,9813.1,'favourite',2029,'落注 favourite:PLA #4',967,'2026-12-02T19:59:02');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,10149.1,'monkey',2030,'落注 monkey:PLA #4',968,'2026-12-02T19:59:02');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,-1156.33,'daily_picks',2031,'落注 daily_picks:WIN #5',969,'2026-12-02T19:59:02');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-60,-1216.33,'daily_picks',2032,'落注 daily_picks:QPL #10',970,'2026-12-02T19:59:02');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-20,-1236.33,'daily_picks',2033,'落注 daily_picks:FCT #11',971,'2026-12-02T19:59:02');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-240,-1476.33,'daily_picks',2034,'落注 daily_picks:TCE #13',972,'2026-12-02T19:59:02');
