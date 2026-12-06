@@ -2231,3 +2231,12 @@ INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES 
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,10032.6,'monkey',2231,'落注 monkey:PLA #9',1067,'2026-12-06T16:59:03');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-20,-2304.69,'daily_picks',2232,'落注 daily_picks:TCE #13',1068,'2026-12-06T16:59:03');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-150,-2454.69,'daily_picks',2233,'落注 daily_picks:FF #14',1069,'2026-12-06T16:59:03');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (2143.19,5589.4,'fixed_combo',2234,'派彩 fixed_combo:PLA_6x63 #1',1001,'2026-12-06T17:18:10');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (22,5611.4,'fixed_combo',2235,'派彩 fixed_combo:QPL_2x3 #3',1004,'2026-12-06T17:18:10');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (2143.19,-311.5,'daily_picks',2236,'派彩 daily_picks:PLA_6x63 #1',1005,'2026-12-06T17:18:10');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (22,-289.5,'daily_picks',2237,'派彩 daily_picks:QPL_2x3 #4',1008,'2026-12-06T17:18:10');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (22,9252,'qpl_box',2238,'派彩 qpl_box:QPL #9',1063,'2026-12-06T17:18:10');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9596,'tri_banker',2239,'派彩 tri_banker:TRI #9',1064,'2026-12-06T17:18:10');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (17.5,10015.6,'favourite',2240,'派彩 favourite:WIN #9',1065,'2026-12-06T17:18:10');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (11.5,10027.1,'favourite',2241,'派彩 favourite:PLA #9',1066,'2026-12-06T17:18:10');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10032.6,'monkey',2242,'派彩 monkey:PLA #9',1067,'2026-12-06T17:18:10');
