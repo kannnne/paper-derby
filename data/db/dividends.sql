@@ -45054,6 +45054,10 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8,10/6,11/1,8
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('10,1,4',6772,'TCE','20261206-ST-06');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,4,10',1051,'TRI','20261206-ST-06');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('10',98,'WIN','20261206-ST-06');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('10/2',70.5,'DBL','20261206-ST-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('10/7',1004.5,'DBL','20261206-ST-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,4,10/2,4,7',35357,'DT','20261206-ST-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,2',844,'FCT','20261206-ST-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2',18.5,'PLA','20261206-ST-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('4',25.5,'PLA','20261206-ST-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7',35,'PLA','20261206-ST-07');
@@ -45061,4 +45065,8 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,7',289,'QIN
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,4',62.5,'QPL','20261206-ST-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,7',103.5,'QPL','20261206-ST-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('4,7',118,'QPL','20261206-ST-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,2,4',3162,'TCE','20261206-ST-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,4,7',360,'TRI','20261206-ST-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,7,10/1,4,10/2,4,7',311528,'TT','20261206-ST-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,7,10/1,4,10/F',1091,'TT_CONS','20261206-ST-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7',122,'WIN','20261206-ST-07');
