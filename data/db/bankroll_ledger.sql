@@ -2188,3 +2188,12 @@ INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES 
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,-2271.19,'daily_picks',2188,'落注 daily_picks:WIN #6',1047,'2026-12-06T15:23:43');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,-2281.19,'daily_picks',2189,'落注 daily_picks:PLA #7',1048,'2026-12-06T15:23:43');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-50,-2331.19,'daily_picks',2190,'落注 daily_picks:QPL #10',1049,'2026-12-06T15:23:43');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (16,9800.1,'place_only',2191,'派彩 place_only:PLA #6',1041,'2026-12-06T15:45:08');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (16,10312.1,'adaptive',2192,'派彩 adaptive:PLA #6',1042,'2026-12-06T15:45:08');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9290,'qpl_box',2193,'派彩 qpl_box:QPL #6',1043,'2026-12-06T15:45:08');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9946.1,'favourite',2194,'派彩 favourite:WIN #6',1044,'2026-12-06T15:45:08');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (16,9962.1,'favourite',2195,'派彩 favourite:PLA #6',1045,'2026-12-06T15:45:08');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10062.6,'monkey',2196,'派彩 monkey:PLA #6',1046,'2026-12-06T15:45:08');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-2331.19,'daily_picks',2197,'派彩 daily_picks:WIN #6',1047,'2026-12-06T15:45:08');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (16,-2315.19,'daily_picks',2198,'派彩 daily_picks:PLA #7',1048,'2026-12-06T15:45:08');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (120.5,-2194.69,'daily_picks',2199,'派彩 daily_picks:QPL #10',1049,'2026-12-06T15:45:08');
