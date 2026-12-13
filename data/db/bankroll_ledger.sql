@@ -2586,3 +2586,12 @@ INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES 
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,9835.7,'favourite',2586,'落注 favourite:PLA #10',1243,'2026-12-13T18:04:20');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,10087.6,'monkey',2587,'落注 monkey:PLA #10',1244,'2026-12-13T18:04:20');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,-2821.36,'daily_picks',2588,'落注 daily_picks:PLA #8',1245,'2026-12-13T18:04:20');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (10.1,4349.14,'fixed_combo',2589,'派彩 fixed_combo:PLA_6x63 #1',1162,'2026-12-13T18:25:29');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (10.1,-2811.26,'daily_picks',2590,'派彩 daily_picks:PLA_6x63 #1',1166,'2026-12-13T18:25:29');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9615.7,'place_only',2591,'派彩 place_only:PLA #10',1239,'2026-12-13T18:25:29');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9574.6,'adaptive',2592,'派彩 adaptive:PLA #10',1240,'2026-12-13T18:25:29');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,8885.5,'qpl_box',2593,'派彩 qpl_box:QPL #10',1241,'2026-12-13T18:25:29');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9835.7,'favourite',2594,'派彩 favourite:WIN #10',1242,'2026-12-13T18:25:29');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9835.7,'favourite',2595,'派彩 favourite:PLA #10',1243,'2026-12-13T18:25:29');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10087.6,'monkey',2596,'派彩 monkey:PLA #10',1244,'2026-12-13T18:25:29');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-2811.26,'daily_picks',2597,'派彩 daily_picks:PLA #8',1245,'2026-12-13T18:25:29');
