@@ -45580,6 +45580,9 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6,2,10,3',157
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6,2,10',1838,'TCE','20261216-HV-08');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,6,10',218,'TRI','20261216-HV-08');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6',70.5,'WIN','20261216-HV-08');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6/2',387,'DBL','20261216-HV-09');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6/8',57.5,'DBL','20261216-HV-09');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,6,10/1,2,8',11262,'DT','20261216-HV-09');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,8',243,'FCT','20261216-HV-09');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1',28.5,'PLA','20261216-HV-09');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2',19.5,'PLA','20261216-HV-09');
