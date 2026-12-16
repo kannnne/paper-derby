@@ -45545,3 +45545,14 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('9,1,3,4',1522
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('9,1,3',15757,'TCE','20261216-HV-06');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,3,9',3066,'TRI','20261216-HV-06');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('9',73.5,'WIN','20261216-HV-06');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,1',238,'FCT','20261216-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1',12.5,'PLA','20261216-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2',38.5,'PLA','20261216-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7',24,'PLA','20261216-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,7',97.5,'QIN','20261216-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,2',79.5,'QPL','20261216-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,7',41,'QPL','20261216-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,7',179,'QPL','20261216-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,1,2',2506,'TCE','20261216-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,2,7',470,'TRI','20261216-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7',73,'WIN','20261216-HV-07');
