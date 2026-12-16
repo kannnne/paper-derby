@@ -2646,3 +2646,12 @@ INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES 
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,-3971.26,'daily_picks',2646,'落注 daily_picks:WIN #6',1277,'2026-12-16T19:59:47');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,-3981.26,'daily_picks',2647,'落注 daily_picks:PLA #8',1278,'2026-12-16T19:59:47');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-30,-4011.26,'daily_picks',2648,'落注 daily_picks:QIN #9',1279,'2026-12-16T19:59:47');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (18.5,9598.7,'place_only',2649,'派彩 place_only:PLA #4',1271,'2026-12-16T20:17:24');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9549.1,'adaptive',2650,'派彩 adaptive:QPL #4',1272,'2026-12-16T20:17:24');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,8840,'qpl_box',2651,'派彩 qpl_box:QPL #4',1273,'2026-12-16T20:17:24');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9770.2,'favourite',2652,'派彩 favourite:WIN #4',1274,'2026-12-16T20:17:24');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (18.5,9788.7,'favourite',2653,'派彩 favourite:PLA #4',1275,'2026-12-16T20:17:24');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10065.1,'monkey',2654,'派彩 monkey:PLA #4',1276,'2026-12-16T20:17:24');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-4011.26,'daily_picks',2655,'派彩 daily_picks:WIN #6',1277,'2026-12-16T20:17:24');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (18.5,-3992.76,'daily_picks',2656,'派彩 daily_picks:PLA #8',1278,'2026-12-16T20:17:24');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-3992.76,'daily_picks',2657,'派彩 daily_picks:QIN #9',1279,'2026-12-16T20:17:24');
