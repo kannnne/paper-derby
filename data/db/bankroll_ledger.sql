@@ -2781,3 +2781,15 @@ INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES 
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9671.7,'favourite',2781,'派彩 favourite:WIN #2',1341,'2026-12-20T13:08:12');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9671.7,'favourite',2782,'派彩 favourite:PLA #2',1342,'2026-12-20T13:08:12');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10028.6,'monkey',2783,'派彩 monkey:PLA #2',1343,'2026-12-20T13:08:12');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-20,9535.7,'place_only',2784,'落注 place_only:PLA #3',1344,'2026-12-20T13:19:09');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-30,9494.6,'adaptive',2785,'落注 adaptive:QIN #3',1345,'2026-12-20T13:19:09');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,9929.5,'win_value',2786,'落注 win_value:WIN #3',1346,'2026-12-20T13:19:09');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-30,8746,'qpl_box',2787,'落注 qpl_box:QPL #3',1347,'2026-12-20T13:19:09');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-40,9196,'tri_banker',2788,'落注 tri_banker:TRI #3',1348,'2026-12-20T13:19:09');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,9661.7,'favourite',2789,'落注 favourite:WIN #3',1349,'2026-12-20T13:19:09');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,9651.7,'favourite',2790,'落注 favourite:PLA #3',1350,'2026-12-20T13:19:09');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,10018.6,'monkey',2791,'落注 monkey:PLA #3',1351,'2026-12-20T13:19:09');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,-6061.43,'daily_picks',2792,'落注 daily_picks:WIN #5',1352,'2026-12-20T13:19:09');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,-6071.43,'daily_picks',2793,'落注 daily_picks:PLA #8',1353,'2026-12-20T13:19:09');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,-6081.43,'daily_picks',2794,'落注 daily_picks:QIN #9',1354,'2026-12-20T13:19:09');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-20,-6101.43,'daily_picks',2795,'落注 daily_picks:FCT #11',1355,'2026-12-20T13:19:09');
