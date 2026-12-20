@@ -45756,7 +45756,11 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('12,7,5,3',305
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('12,7,5',551,'TCE','20261220-ST-10');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('5,7,12',172,'TRI','20261220-ST-10');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('12',25.5,'WIN','20261220-ST-10');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('12/3',118,'DBL','20261220-ST-11');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('12/8',47,'DBL','20261220-ST-11');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('5,7,12/3,8,14',17087,'DT','20261220-ST-11');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,8',518,'FCT','20261220-ST-11');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,3,8,14',2017,'FF','20261220-ST-11');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('14',32,'PLA','20261220-ST-11');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3',19.5,'PLA','20261220-ST-11');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8',35,'PLA','20261220-ST-11');
@@ -45764,6 +45768,7 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,8',346,'QIN
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,14',91.5,'QPL','20261220-ST-11');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,8',113,'QPL','20261220-ST-11');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8,14',208.5,'QPL','20261220-ST-11');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,8,14,2',42478,'QTT','20261220-ST-11');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('11/14/3/5/12/3',413658,'SIXUP','20261220-ST-11');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,11/6,14/3,5/5,6/7,12/3,8',5005,'SIXUP','20261220-ST-11');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('5/12/3',1040,'TBL','20261220-ST-11');
