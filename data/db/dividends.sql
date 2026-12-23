@@ -45835,8 +45835,11 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('9,1,6,4',8111
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('9,1,6',861,'TCE','20261223-HV-04');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,6,9',209,'TRI','20261223-HV-04');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('9',23,'WIN','20261223-HV-04');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('9/5',17.5,'DBL','20261223-HV-05');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('9/6',128.5,'DBL','20261223-HV-05');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,6,9/5,6,10',8820,'DT','20261223-HV-05');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6,5',274,'FCT','20261223-HV-05');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,5,6,10',1207,'FF','20261223-HV-05');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('10',29,'PLA','20261223-HV-05');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('5',15.5,'PLA','20261223-HV-05');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6',20,'PLA','20261223-HV-05');
@@ -45844,6 +45847,7 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('5,6',125,'QIN
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('5,10',67.5,'QPL','20261223-HV-05');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('5,6',47.5,'QPL','20261223-HV-05');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6,10',99,'QPL','20261223-HV-05');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6,5,10,2',25285,'QTT','20261223-HV-05');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2/9/5',116,'TBL','20261223-HV-05');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2/9/6',752,'TBL','20261223-HV-05');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6,5,10',2462,'TCE','20261223-HV-05');
