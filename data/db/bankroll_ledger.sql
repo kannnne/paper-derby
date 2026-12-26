@@ -3152,3 +3152,12 @@ INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES 
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,9507.7,'favourite',3152,'落注 favourite:WIN #11',1526,'2026-12-26T17:33:48');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,9497.7,'favourite',3153,'落注 favourite:PLA #11',1527,'2026-12-26T17:33:48');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,10388.6,'monkey',3154,'落注 monkey:PLA #11',1528,'2026-12-26T17:33:48');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (1108.42,6343.49,'fixed_combo',3155,'派彩 fixed_combo:PLA_6x63 #1',1448,'2026-12-26T17:55:56');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,6343.49,'fixed_combo',3156,'派彩 fixed_combo:QPL_2x3 #3',1451,'2026-12-26T17:55:56');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (1108.42,-3102.91,'daily_picks',3157,'派彩 daily_picks:PLA_6x63 #1',1452,'2026-12-26T17:55:56');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-3102.91,'daily_picks',3158,'派彩 daily_picks:QPL_2x3 #4',1455,'2026-12-26T17:55:56');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9473.7,'place_only',3159,'派彩 place_only:PLA #11',1524,'2026-12-26T17:55:56');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,8964.5,'qpl_box',3160,'派彩 qpl_box:QPL #11',1525,'2026-12-26T17:55:56');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9497.7,'favourite',3161,'派彩 favourite:WIN #11',1526,'2026-12-26T17:55:56');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9497.7,'favourite',3162,'派彩 favourite:PLA #11',1527,'2026-12-26T17:55:56');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10388.6,'monkey',3163,'派彩 monkey:PLA #11',1528,'2026-12-26T17:55:56');
