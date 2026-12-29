@@ -46199,7 +46199,11 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,3,12,6',186
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,3,12',18580,'TCE','20261229-HV-06');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,7,12',4637,'TRI','20261229-HV-06');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7',149.5,'WIN','20261229-HV-06');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7/10',236,'DBL','20261229-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7/7',302.5,'DBL','20261229-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,7,12/7,8,10',435512,'DT','20261229-HV-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,10',268,'FCT','20261229-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,8,9,10',2284,'FF','20261229-HV-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('10',31,'PLA','20261229-HV-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7',13,'PLA','20261229-HV-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8',45.5,'PLA','20261229-HV-07');
@@ -46207,6 +46211,8 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,10',159,'QI
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,10',59.5,'QPL','20261229-HV-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,8',90,'QPL','20261229-HV-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8,10',192,'QPL','20261229-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,10,8,9',28911,'QTT','20261229-HV-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,10,8',2509,'TCE','20261229-HV-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,8,10',719,'TRI','20261229-HV-07');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,6,8/3,7,12/F',207652,'TT_CONS','20261229-HV-07');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7',28,'WIN','20261229-HV-07');

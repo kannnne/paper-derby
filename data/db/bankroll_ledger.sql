@@ -3283,3 +3283,4 @@ INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES 
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (28,9643.2,'favourite',3283,'派彩 favourite:WIN #7',1590,'2026-12-29T21:57:27');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (13,9656.2,'favourite',3284,'派彩 favourite:PLA #7',1591,'2026-12-29T21:57:27');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10332.6,'monkey',3285,'派彩 monkey:PLA #7',1592,'2026-12-29T21:57:27');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-4400.16,'daily_picks',3286,'派彩 daily_picks:FF #14',1593,'2026-12-29T21:59:41');
