@@ -3192,3 +3192,13 @@ INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES 
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,9498.7,'favourite',3192,'落注 favourite:PLA #2',1551,'2026-12-29T18:59:11');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,10368.6,'monkey',3193,'落注 monkey:PLA #2',1552,'2026-12-29T18:59:11');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,-4242.91,'daily_picks',3194,'落注 daily_picks:PLA #8',1553,'2026-12-29T18:59:11');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (57.5,5320.99,'fixed_combo',3195,'派彩 fixed_combo:QPL_2x3 #1',1530,'2026-12-29T19:22:53');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (57.5,-4185.41,'daily_picks',3196,'派彩 daily_picks:QPL_2x3 #2',1535,'2026-12-29T19:22:53');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (22.5,9466.2,'place_only',3197,'派彩 place_only:PLA #2',1546,'2026-12-29T19:22:53');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10104.6,'adaptive',3198,'派彩 adaptive:PLA #2',1547,'2026-12-29T19:22:53');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,8904.5,'qpl_box',3199,'派彩 qpl_box:QPL #2',1548,'2026-12-29T19:22:53');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9109,'tri_banker',3200,'派彩 tri_banker:TRI #2',1549,'2026-12-29T19:22:53');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9498.7,'favourite',3201,'派彩 favourite:WIN #2',1550,'2026-12-29T19:22:53');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9498.7,'favourite',3202,'派彩 favourite:PLA #2',1551,'2026-12-29T19:22:53');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10368.6,'monkey',3203,'派彩 monkey:PLA #2',1552,'2026-12-29T19:22:53');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-4185.41,'daily_picks',3204,'派彩 daily_picks:PLA #8',1553,'2026-12-29T19:22:53');
