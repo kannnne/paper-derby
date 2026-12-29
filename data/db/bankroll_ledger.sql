@@ -3220,3 +3220,12 @@ INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES 
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,10348.6,'monkey',3220,'落注 monkey:PLA #4',1564,'2026-12-29T20:04:19');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-10,-4195.41,'daily_picks',3221,'落注 daily_picks:WIN #5',1565,'2026-12-29T20:04:19');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-240,-4435.41,'daily_picks',3222,'落注 daily_picks:QTT #15',1566,'2026-12-29T20:04:19');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (345.25,5666.24,'fixed_combo',3223,'派彩 fixed_combo:QPL_2x3 #2',1531,'2026-12-29T20:21:16');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (345.25,-4090.16,'daily_picks',3224,'派彩 daily_picks:QPL_2x3 #3',1536,'2026-12-29T20:21:16');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9475.2,'place_only',3225,'派彩 place_only:PLA #4',1559,'2026-12-29T20:21:16');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (25,8961,'qpl_box',3226,'派彩 qpl_box:QPL #4',1560,'2026-12-29T20:21:16');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9069,'tri_banker',3227,'派彩 tri_banker:TRI #4',1561,'2026-12-29T20:21:16');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (32,9596.7,'favourite',3228,'派彩 favourite:WIN #4',1562,'2026-12-29T20:21:16');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (15,9611.7,'favourite',3229,'派彩 favourite:PLA #4',1563,'2026-12-29T20:21:16');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (14,10362.6,'monkey',3230,'派彩 monkey:PLA #4',1564,'2026-12-29T20:21:16');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-4090.16,'daily_picks',3231,'派彩 daily_picks:WIN #5',1565,'2026-12-29T20:21:16');
