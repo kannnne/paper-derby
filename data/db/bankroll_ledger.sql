@@ -3254,3 +3254,17 @@ INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES 
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-20,-4160.16,'daily_picks',3254,'落注 daily_picks:FCT #11',1583,'2026-12-29T21:05:07');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-50,-4210.16,'daily_picks',3255,'落注 daily_picks:TRI #12',1584,'2026-12-29T21:05:07');
 INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (-40,-4250.16,'daily_picks',3256,'落注 daily_picks:TCE #13',1585,'2026-12-29T21:05:07');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9457.2,'place_only',3257,'派彩 place_only:PLA #6',1572,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9954.6,'adaptive',3258,'派彩 adaptive:TRI #6',1573,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9919.5,'win_value',3259,'派彩 win_value:WIN #6',1574,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,8954,'qpl_box',3260,'派彩 qpl_box:QPL #6',1575,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10385,'qin_banker',3261,'派彩 qin_banker:QIN #6',1576,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9029,'tri_banker',3262,'派彩 tri_banker:TRI #6',1577,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9635.2,'favourite',3263,'派彩 favourite:WIN #6',1578,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,9635.2,'favourite',3264,'派彩 favourite:PLA #6',1579,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,10342.6,'monkey',3265,'派彩 monkey:PLA #6',1580,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-4250.16,'daily_picks',3266,'派彩 daily_picks:QIN #9',1581,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-4250.16,'daily_picks',3267,'派彩 daily_picks:QPL #10',1582,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-4250.16,'daily_picks',3268,'派彩 daily_picks:FCT #11',1583,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-4250.16,'daily_picks',3269,'派彩 daily_picks:TRI #12',1584,'2026-12-29T21:22:44');
+INSERT INTO bankroll_ledger (amount,balance,bot_id,id,note,ticket_id,ts) VALUES (0,-4250.16,'daily_picks',3270,'派彩 daily_picks:TCE #13',1585,'2026-12-29T21:22:44');
