@@ -46135,6 +46135,11 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8,2,12,1',301
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8,2,12',4287,'TCE','20261229-HV-02');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,8,12',985,'TRI','20261229-HV-02');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8',50,'WIN','20261229-HV-02');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8/3',310.5,'DBL','20261229-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('8/7',71,'DBL','20261229-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('2,8,12/3,7,9',57927,'DT','20261229-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,7',648,'FCT','20261229-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,7,8,9',292,'FF','20261229-HV-03');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3',25.5,'PLA','20261229-HV-03');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7',19,'PLA','20261229-HV-03');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('9',23.5,'PLA','20261229-HV-03');
@@ -46142,4 +46147,7 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,7',241,'QIN
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,7',75,'QPL','20261229-HV-03');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,9',91.5,'QPL','20261229-HV-03');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,9',77,'QPL','20261229-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,7,9,8',7203,'QTT','20261229-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,7,9',2894,'TCE','20261229-HV-03');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3,7,9',478,'TRI','20261229-HV-03');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('3',80.5,'WIN','20261229-HV-03');
