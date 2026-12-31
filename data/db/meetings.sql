@@ -296,4 +296,4 @@ INSERT INTO meetings (date,first_post_time,n_races,status,venue) VALUES ('2026-1
 INSERT INTO meetings (date,first_post_time,n_races,status,venue) VALUES ('2026-12-23','2026-12-23T18:40',9,'results','HV');
 INSERT INTO meetings (date,first_post_time,n_races,status,venue) VALUES ('2026-12-26','2026-12-26T12:30',11,'results','ST');
 INSERT INTO meetings (date,first_post_time,n_races,status,venue) VALUES ('2026-12-29','2026-12-29T18:40',9,'results','HV');
-INSERT INTO meetings (date,first_post_time,n_races,status,venue) VALUES ('2027-01-01','2027-01-01T12:30',11,'scheduled','ST');
+INSERT INTO meetings (date,first_post_time,n_races,status,venue) VALUES ('2027-01-01','2027-01-01T12:30',11,'card','ST');
