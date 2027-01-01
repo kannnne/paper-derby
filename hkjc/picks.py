@@ -1289,7 +1289,7 @@ def settle_item(item, data) -> dict:
                 nw += status == "win"
             res = {"stake": unit * len(combos), "payout": pay, "n_winning_units": nw}
     stake, pay, nw = float(res["stake"]), float(res["payout"]), int(res["n_winning_units"])
-    detail = (f"中 {nw} 注，派彩 ${pay:,.1f}" if nw else
+    detail = (f"中 {nw} 注，派彩 ${pay:,.2f}" if nw else
               ("退款" if abs(pay - stake) < 1e-6 and pay > 0 else "冇中"))
     return {"stake": round(stake, 2), "payout": round(pay, 2), "profit": round(pay - stake, 2),
             "hit": nw > 0, "n_win": nw, "detail": detail, "leg_hits": res.get("leg_hits")}

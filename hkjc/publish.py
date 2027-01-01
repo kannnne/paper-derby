@@ -705,7 +705,7 @@ def build_picks(conn, date, venue, races) -> dict | None:
             nw = int(det.get("n_winning_units") or 0)
             pay, prof = _f(t["payout"], 2), _f(t["profit"], 2)
             res = {"hit": nw > 0, "payout": pay, "profit": prof,
-                   "detail": (f"中 {nw} 注，派彩 ${pay:,.1f}" if nw else "冇中"), "hypothetical": False}
+                   "detail": (f"中 {nw} 注，派彩 ${pay:,.2f}" if nw else "冇中"), "hypothetical": False}
         elif t is None and _races_done(byrn, it) and it.get("legs_raw"):
             try:
                 r = _picks.settle_item(it, data)
