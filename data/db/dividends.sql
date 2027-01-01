@@ -46376,7 +46376,11 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,5,6,4',8758
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7,5,6',786,'TCE','20270101-ST-08');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('5,6,7',259,'TRI','20270101-ST-08');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7',23.5,'WIN','20270101-ST-08');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7/5',39.5,'DBL','20270101-ST-09');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('7/6',198,'DBL','20270101-ST-09');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('5,6,7/1,5,6',13818,'DT','20270101-ST-09');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6,5',696,'FCT','20270101-ST-09');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,3,5,6',1186,'FF','20270101-ST-09');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1',15,'PLA','20270101-ST-09');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('5',28.5,'PLA','20270101-ST-09');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6',24,'PLA','20270101-ST-09');
@@ -46384,5 +46388,7 @@ INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('5,6',374,'QIN
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,5',81.5,'QPL','20270101-ST-09');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,6',57.5,'QPL','20270101-ST-09');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('5,6',111,'QPL','20270101-ST-09');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6,5,1,3',33769,'QTT','20270101-ST-09');
+INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6,5,1',2641,'TCE','20270101-ST-09');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('1,5,6',419,'TRI','20270101-ST-09');
 INSERT INTO dividends (combination,dividend,pool,race_id) VALUES ('6',75,'WIN','20270101-ST-09');
